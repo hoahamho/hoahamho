@@ -1,7 +1,6 @@
 - 👋 Hi, I’m Hoa ham ho
 - 👀 I’m interested in build blockchain app
 - 🌱 I’m currently learning solidity,...
-- 💞️ I’m looking to collaborate in 2023
 - 📫 Contact me via twiter @Hoahamho1 or telegram @hoahamho
 
 <!---
